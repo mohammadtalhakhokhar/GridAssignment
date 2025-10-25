@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+body{background-color: white;
+display: flex;
+justify-content: center;
+align-items: center;
+color: black;
+height: 100vh;}
+
+
+
+.contenir{display: grid;
+grid-template-columns:repeat(6,1fr); 
+grid-template-rows:20px 20px;
+gap: 5px;
+grid-template-areas: 
+"Header Header"
+"a1 Aside"
+"a2 Aside"
+"a3 Aside"
+"a4 Aside"
+"a5 Aside"
+"a6 Aside"
+"footer footer";
+text-align: center;
+font-size: 15px;    }
+
+
+/*.contenir>div{border-radius: 10px;}*/
+
+.Header{grid-area: Header; 
+    background-color: blue;
+color: white;
+width: 250%;}
+
+
+
+
+.a1{grid-area: a1;
+    background-color: yellow;
+color: black;
+width:370%; }
+
+
+.a2{grid-area: a2;
+background-color: yellow;
+color: black;
+width:370%;}
+
+.a3{grid-area: a3;
+background-color: yellow;
+color: black;
+width:370%;}
+
+
+
+.a4{grid-area: a4;
+background-color: yellow;
+color: black;
+width:370%;}
+
+
+.a5{grid-area: a5;
+background-color: yellow;
+color: black;
+width:370%;}
+
+
+.a6{grid-area: a6;
+background-color: yellow;
+color: black;
+text-align: center;
+width: 370%;}
+
+
+.Aside{grid-area: Aside;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+background-color: red;
+color: black;
+text-align: center;
+width: 150%;
+height:100%;
+margin-left: 265%;
+}
+
+.footer{grid-area: footer;
+background-color: darkslateblue;
+color: black;
+text-align: center;
+width: 250%;}
+
+
+
+
+
+
+    </style>
+</head>
+<body>
+    <div class="contenir">
+<div class="Header">Header</div>
+<div class="a1">Article 1</div>
+<div class="a2">Article 2 </div>
+<div class="a3">Artice 3</div>
+<div class="a4">Article 4</div>
+<div class="a5">Article 5</div>
+<div class="a6">Article 6</div>
+<div class="Aside">Aside</div>
+<div class="footer">Footer</div>
+
+
+
+
+    </div>
+</body>
+</html>
